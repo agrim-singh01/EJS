@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Details</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <h1>Student Details</h1>
+
+  <p><b>Student ID:</b> <%= student.id %></p>
+  <p><b>Name:</b> <%= student.name %></p>
+  <p><b>Course:</b> <%= student.course %></p>
+  <p><b>Age:</b> <%= student.age %></p>
+  <p><b>Marks:</b> <%= student.marks %></p>
+
+  <p><b>Performance:</b>
+    <% if (student.marks >= 80) { %>
+      Excellent
+    <% } else if (student.marks >= 50) { %>
+      Average
+    <% } else { %>
+      Needs Improvement
+    <% } %>
+  </p>
+
+  <p><b>Fees Status:</b>
+    <% if (student.feesPaid) { %>
+      Paid
+    <% } else { %>
+      Pending
+    <% } %>
+  </p>
+
+  <br>
+  <a href="/students">Back to Students</a>
+
+</body>
+</html>

@@ -1,0 +1,20 @@
+<%- include("partials/navbar") %>
+
+<h1>Student Management Dashboard</h1>
+
+<div class="box">
+  <h3>Total Students: <%= totalStudents %></h3>
+</div>
+
+<div class="box">
+  <h3>Fees Paid: <%= paidCount %></h3>
+</div>
+
+<div class="box">
+  <h3>Fees Pending: <%= unpaidCount %></h3>
+</div>
+
+<br>
+<a href="/students">View All Students</a>
+
+<%- include("partials/footer") %>

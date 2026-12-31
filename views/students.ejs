@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>All Students</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <h1>All Students</h1>
+
+  <table border="1">
+    <tr>
+      <th>Student ID</th>
+      <th>Name</th>
+      <th>Course</th>
+      <th>Age</th>
+      <th>Marks</th>
+      <th>Fees Status</th>
+    </tr>
+
+    <% for (let i = 0; i < students.length; i++) { %>
+      <tr>
+        <td><%= students[i].id %></td>
+        <td>
+          <a href="/students/<%= students[i].id %>">
+            <%= students[i].name %>
+          </a>
+        </td>
+        <td><%= students[i].course %></td>
+        <td><%= students[i].age %></td>
+        <td>
+          <%= students[i].marks %> (
+          <% if (students[i].marks >= 80) { %>
+          <p>not bad bad</p>
+          <% } else if (students[i].marks >= 50) { %>
+            <p>yeah yeah i heard you bbruh</p>
+          <% } else { %>
+            <p>✨</p>
+          <% } %>
+          )
+        </td>
+        <td>
+          <% if (students[i].feesPaid) { %>
+            <p>take hall ticket</p>
+          <% } else { %>
+            <p>you wont seat in exam</p>
+          <% } %>
+        </td>
+      </tr>
+    <% } %>
+  </table>
+
+</body>
+</html>
